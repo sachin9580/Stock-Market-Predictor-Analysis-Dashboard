@@ -236,10 +236,10 @@ Open the ML/LSTM notebook and execute sequentially.
 
 # 👨‍💻 Author
 
-**Jeet Lohar**
+**Sachin Maurya**
 Data Analyst | Machine Learning Enthusiast | Python Developer
 
-🔗 LinkedIn: [https://www.linkedin.com/in/jeet-lohar/](https://www.linkedin.com/in/jeet-lohar/)
+🔗 LinkedIn: [https://www.linkedin.com/in/contactsachinmaurya/](https://www.linkedin.com/in/contactsachinmaurya/)
 
 ---
 
