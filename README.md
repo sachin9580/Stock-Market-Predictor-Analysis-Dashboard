@@ -237,7 +237,7 @@ Open the ML/LSTM notebook and execute sequentially.
 # 👨‍💻 Author
 
 **Sachin Maurya**
-Data Analyst | Machine Learning Enthusiast | Python Developer
+Data Science | Machine Learning Enthusiast 
 
 🔗 LinkedIn: [https://www.linkedin.com/in/contactsachinmaurya/](https://www.linkedin.com/in/contactsachinmaurya/)
 
