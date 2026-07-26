@@ -257,6 +257,4 @@ It bridges the gap between **Data Science, Financial Analytics, and Business Int
 
 ---
 
-# 📜 License
 
-This project is licensed under the MIT License.
